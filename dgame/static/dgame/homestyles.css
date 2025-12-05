@@ -1,0 +1,78 @@
+/* Overall container */
+.overall-homepage-container {
+    /* Full viewport height */
+    min-height: 100vh;
+
+    /* Center content */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 40px;
+
+    /* Background */
+    background: linear-gradient(to bottom right, #1a1a2e, #162447);
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #ffffff;
+
+    /* Rounded container and shadow for a “card” look */
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+
+    /* Smooth font */
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header / Title */
+.overall-homepage-container h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px #000000;
+}
+
+/* Paragraphs / info */
+.overall-homepage-container p {
+    font-size: 1.2rem;
+    margin: 5px 0;
+}
+
+/* Monster list */
+.overall-homepage-container ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.overall-homepage-container li {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    transition: transform 0.2s;
+}
+
+.overall-homepage-container li:hover {
+    transform: scale(1.05);
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Buttons (if you add choices later) */
+.overall-homepage-container button {
+    padding: 10px 25px;
+    margin: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #e94560;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.overall-homepage-container button:hover {
+    background-color: #d7374f;
+    transform: scale(1.1);
+}

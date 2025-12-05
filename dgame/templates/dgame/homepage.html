@@ -1,0 +1,40 @@
+{% load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dangeons game</title>
+    <link rel="stylesheet" href="{% static 'dgame/homestyles.css' %}">
+
+</head>
+<body>
+    <div class="overall-homepage-container">
+<div class="header-section">
+    <h1 class="main_title">{{ player.name }}'s Adventure</h1>
+</div>
+<div class="user_info_data">
+   <p class="user_info">Health: {{player.health}}</p>
+    <p class="user_info">Strength: {{player.strength}}</p>
+     <p class="user_info">Gold: {{player.gold}}</p>
+      <h3>Inventory </h3>
+     {% for item in player.inventory%}
+         <p class="user_info">{{forloop.counter}}:{{item}}</p>
+         {% endfor %}
+</div>
+
+<div class="enemies_section">
+    {% for monster in monsters %}
+     <p>----------------------Checking odds for monster {{monster.name}}-----------------------</p>
+     {% if player.strength >= monster.strength%}
+     <p>You can defeat the {{monster.name}} monster</p>
+     {% else %}
+     <p>You cannot defeat the {{monster.name}} monster</p>
+     {% endif%}
+
+     {% endfor %}
+</div>
+
+    </div>
+</body>
+</html>
